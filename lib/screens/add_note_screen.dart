@@ -26,7 +26,6 @@ class _AddNoteScreenState extends State<AddNoteScreen> {
   Future<void> saveNote() async {
     if (!_formKey.currentState!.validate()) return;
 
-    // 🔹 keyboard hide
     FocusScope.of(context).unfocus();
 
     setState(() => loading = true);

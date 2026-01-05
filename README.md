@@ -1,16 +1,30 @@
-# flutter_application_1
+Flutter Firebase Notes App
 
-A new Flutter project.
+A simple and clean Notes application built using Flutter and Firebase.
+The app allows users to register, log in, add, view, and delete notes securely with real-time data synchronization.
 
-## Getting Started
+Features
 
-This project is a starting point for a Flutter application.
+Firebase Authentication using Email & Password
 
-A few resources to get you started if this is your first Flutter project:
+Add, view, and delete notes
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+Secure data storage using Cloud Firestore
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Real-time updates with StreamBuilder
+
+Loading indicators and proper error handling
+
+Clean UI and smooth navigation flow
+
+Firebase sensitive configuration files excluded from GitHub
+
+Tech Stack
+
+Flutter
+
+Firebase Authentication
+
+Cloud Firestore
+
+Dart (async/await)
